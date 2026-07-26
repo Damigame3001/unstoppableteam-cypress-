@@ -1,0 +1,41 @@
+{
+  "validApplicant": {
+    "name": "QA Test Applicant",
+    "emailPrefix": "damilola.qa",
+    "emailDomain": "example.com",
+    "upworkProfileUrl": "https://www.upwork.com/freelancers/~0123456789abcdef",
+    "jobPostingUrl": "https://www.upwork.com/jobs/~0123456789abcdef",
+    "jobPostingName": "QA Automation Engineer",
+    "jobPlatform": "Upwork",
+    "coverLetter": "I am an experienced QA tester with hands-on experience testing web and mobile applications, user flows, forms, authentication, usability, and structured bug reporting.",
+    "portfolioLink": "https://www.loom.com/share/7375a4a27dfa4c9ab94464db787c4771",
+    "workingHours": "I am available during UCL/UK working hours and can also support scheduled meetings when needed.",
+    "voiceRecordingLink": "https://www.loom.com/share/7375a4a27dfa4c9ab94464db787c4771",
+    "communicationMethod": "Upwork messages before contract approval, then email or scheduled Google Meet/Zoom as required."
+  },
+  "invalidApplicant": {
+    "name": "",
+    "email": "not-a-valid-email",
+    "upworkProfileUrl": "not-a-valid-upwork-url",
+    "jobPostingUrl": "",
+    "jobPostingName": "",
+    "jobPlatform": "",
+    "coverLetter": ""
+  },
+  "invalidLogin": {
+    "email": "fake.user+qa@example.com",
+    "password": "WrongPassword123!"
+  },
+  "invalidEmailFormats": {
+    "loginEmail": "not-an-email",
+    "registrationEmail": "bad-email-format"
+  },
+  "onboardingAnswers": {
+    "portfolioLink": "https://www.loom.com/share/7375a4a27dfa4c9ab94464db787c4771",
+    "uclTimeComfortable": "yes",
+    "availableWorkingHours": "I am available during UCL/UK working hours and can also support scheduled meetings when needed.",
+    "speaksEnglish": "yes",
+    "voiceRecordingLink": "https://www.loom.com/share/7375a4a27dfa4c9ab94464db787c4771",
+    "preferredCommunication": "Upwork messages before contract approval, then email or scheduled Google Meet/Zoom as required."
+  }
+}
